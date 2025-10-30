@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corixa Co | AI Solutions</title>
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --bg: #f9fafb;
+      --text: #111827;
+      --accent: #10b981;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    header {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    p {
+      max-width: 500px;
+      line-height: 1.5;
+      margin: 1rem auto;
+    }
+
+    button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: var(--accent);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .content {
+      animation: fadeIn 1s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <header>Welcome to Corixa Co</header>
+    <p>
+      We build modern AI-powered solutions for businesses worldwide.
+      Explore innovation, automation, and intelligence with Corixa.
+    </p>
+    <button id="contactBtn">Contact Us</button>
+  </div>
+
+  <footer>© 2025 Corixa Co. All rights reserved.</footer>
+
+  <script>
+    document.getElementById("contactBtn").addEventListener("click", () => {
+      alert("📧 Contact us at: hello@corixa-co.com");
+    });
+  </script>
+</body>
+</html>
